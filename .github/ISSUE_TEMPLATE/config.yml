@@ -1,0 +1,4 @@
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/cobell-ai/cobell/security/advisories/new
+    about: Send a private report about a vulnerability or suspected exposure of sensitive data.
