@@ -2,6 +2,8 @@
 
 Choose room visibility and Desktop/Mobile delivery for a DingDong notification.
 
+Tell your DingDong when to send a notification, for example “Send me a DingDong notification if the nightly import fails.” It uses Notification Sender when a condition you explicitly gave it is met. Completed chat messages and interactive questions can already alert your device through your message notification settings.
+
 ## Start here
 
 **Desktop:** Top navigation → Management → Gear → select the Gear → Notification Sender configuration.
@@ -34,5 +36,7 @@ Also find this under: send alert, delivery devices, notification card, Notificat
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/management/notification-sender.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/management/README.md)
 
 [Enable Cobell OS notifications](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/os-notifications.md) · [Respond to a DingDong notification](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/dingdong-hook.md)
+
+[Hand off work between DingDongs](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/use-cases/dingdong-handoff.md)
 
 Reviewed: 2026-10-23. UI labels use the English app language.

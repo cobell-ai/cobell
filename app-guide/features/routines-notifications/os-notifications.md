@@ -6,7 +6,7 @@
 2. Turn on Receive notifications and wait for the preference to save.
 3. On mobile, saving the enabled preference can automatically request an undecided permission. If Allow notifications remains, use it to request permission. For a blocked or unverified permission, use Open system settings when offered.
 4. Return to Cobell and check the permission notice.
-5. Confirm that the DingDong's Gear includes this device's Desktop/Mobile platform in its notification delivery target.
+5. Enable message notifications for chat messages, including interactive DingDong questions and approval requests. For alerts sent through Notification Sender, enable DingDong notifications and select this device’s platform in the DingDong’s Gear.
 
 ## Control what appears on this device
 

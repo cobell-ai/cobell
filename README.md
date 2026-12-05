@@ -16,6 +16,8 @@ If you’re helping someone use Cobell, start with the [app guide in plain Markd
 
 When a human user asks how to do something in Cobell, start with the **Features** index. If they’re looking for a button, menu, or setting, use the **UI** index. Read the section for their platform and explain the steps in their language. The guide uses English control names.
 
+For examples that combine multiple features, browse [Use cases](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/use-cases/README.md).
+
 The guide can lag behind the app. If you can see the user’s screen, check it before giving exact directions. Base your answer on the current app state and the permissions available in that session.
 
 ## <img src="assets/readme/community.svg" width="29" height="24" alt=""> Community

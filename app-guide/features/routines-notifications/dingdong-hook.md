@@ -3,14 +3,14 @@
 ## Configure the response
 
 1. Create a DingDong-notification AI-response rule and select its room and responder.
-2. Choose Current-room responder, or choose Other sources and add the sources to observe.
+2. For its own notifications in this room, choose the current-room responder. To choose senders or combine sources, choose **Select notification sources** and add each source.
 3. Enter optional title/content filters and the response prompt.
-4. Choose the response destination. Original notification thread and child thread are available only for the current-room responder source.
+4. Choose the response destination. **Notification source thread** and **New child of the notification thread** are available for the current-room responder or when every source is a Chat source that explicitly selects only the response room. For other configurations, choose the main chat or a new top-level thread in the response room.
 5. Choose the normal-session execution condition, save and confirm the rule is enabled.
 
-## Select other sources
+## Select notification sources
 
-Add Chat for a DingDong in selected/all other chat rooms, Flow for selected/all nodes with an optional assigned-DingDong filter, or All activity for a DingDong across chat and Flow work. See [notification source selection](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/notification-sources.md).
+Add **Chat** for each owned sender. To receive from a DingDong in the response room, check that room explicitly, including when the sender is the responder. **All other chat rooms** and **All activity** skip chat notifications from the response room. **Flow** can select nodes and filter by assigned DingDong. See [notification source selection](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/notification-sources.md).
 
 ## Completion and recovery
 
@@ -20,4 +20,6 @@ Blank filters match all applicable text. Inspect the originating notification's 
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/routines-notifications/dingdong-hook.md) · [Routines and notifications index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/README.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+[Hand off work between DingDongs](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/use-cases/dingdong-handoff.md)
+
+Reviewed on 2026-12-05. UI labels use the English app language.

@@ -2,12 +2,13 @@
 
 Reference for DingDongs helping people operate Cobell. Read the relevant guide before giving button-by-button directions.
 
-## Two ways to look up a topic
+## Find a guide
 
 - [UI: find a screen, button or menu](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/README.md)
 - [Features: find the user’s goal](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/README.md)
+- [Use cases](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/use-cases/README.md) combine features to complete a task.
 
-Both indexes cover the following areas. Each topic contains desktop and mobile paths, with CLI where relevant.
+The UI and Features indexes cover the following areas. Each topic contains desktop and mobile paths, with CLI where relevant.
 
 | Area | Covers |
 |---|---|

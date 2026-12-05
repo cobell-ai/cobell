@@ -4,7 +4,7 @@ Choose where a DingDong-notification hook listens. A source selector describes t
 
 ## Open this screen
 
-**Desktop:** DingDong notification hook → Other sources or Flow notification hook → Add notification source.
+**Desktop:** DingDong notification hook → Select notification sources → Add. In a Flow notification hook, open Add notification source.
 
 **Mobile:** The same hook editors → Add notification source → source-selection screen.
 
@@ -28,10 +28,10 @@ Choose where a DingDong-notification hook listens. A source selector describes t
 
 Chat requires a DingDong and selected rooms unless all rooms is chosen. Flow requires a Flow and selected nodes unless All nodes is chosen. All activity requires a DingDong. The hook matches any of its source selectors; adding multiple selectors does not require every source to publish together.
 
-The Chat room selector omits the current responder/current room pair for an AI-response hook; use Current-room responder for that source. An unavailable saved filter must be reselected or cleared. Adding/removing a source edits the hook draft; save the whole hook afterwards.
+The Chat room list includes eligible rooms where the chosen DingDong participates. For an AI-response hook, check the response room explicitly to include that sender there. All other chat rooms and All activity skip chat events from the response room. An unavailable saved filter must be reselected or cleared. Adding/removing a source edits the hook draft; save the whole hook afterwards.
 
 ## Related guides
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/notification-sources.md) · [Routines and notifications index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/routines-notifications/README.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+Reviewed on 2026-12-05. UI labels use the English app language.

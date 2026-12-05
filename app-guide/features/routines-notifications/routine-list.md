@@ -3,8 +3,8 @@
 ## Create a Routine
 
 1. Open Routine on desktop or Shortcuts → Routine on mobile.
-2. Choose Create and one of DingDong notification, Mobile notification or Scheduler.
-3. Choose AI response or Flow.
+2. Choose Create and one of Message hook, DingDong notification, Mobile notification or Scheduler.
+3. Choose AI response for a message hook. Other trigger types also support Flow.
 4. For AI response, select a room and your responding DingDong. For Flow, select the target Flows in its editor.
 5. Configure the trigger and save. On desktop, review the creation summary before the final save.
 

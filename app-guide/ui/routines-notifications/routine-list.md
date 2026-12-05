@@ -1,6 +1,6 @@
 # Manage automatic Routines: screen reference
 
-Manage three trigger types: DingDong notification, Mobile notification and Scheduler. Each can request an AI response or run Flows.
+A message hook runs a DingDong in the chat where a matching message was posted. DingDong notification, Mobile notification and Scheduler can request an AI response or run Flows.
 
 ## Open this screen
 

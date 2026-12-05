@@ -22,7 +22,7 @@ Allow a personal device to display DingDong alerts.
 
 ## Conditions and results
 
-OS delivery depends on the DingDong's Gear target platform, the device's Cobell delivery preference and OS permission. This setting belongs to normal personal sign-in; agent sessions are excluded. Return from system settings and recheck permission state.
+Message notifications cover chat messages, including DingDong questions with an answer form and approval requests. DingDong notifications cover events published through Notification Sender and also use the target platforms selected in Gear. Both categories follow the device’s Cobell preferences and OS permission. These settings apply to normal personal sign-in. Return from system settings and recheck permission state.
 
 Permission to display Cobell alerts does not grant Android access to read other apps' notifications. That observation access is configured separately for Mobile notification hooks. Saving a preference can fail; inspect the error before treating delivery as enabled.
 
