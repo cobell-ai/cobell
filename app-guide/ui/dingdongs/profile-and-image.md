@@ -45,6 +45,8 @@ The list shows related chats available to the current account and may not includ
 
 There is no navigable Owner row in the mobile bot profile. A missing or inaccessible scoped participant can show an unavailable profile; return and reopen from the current chat. The unavailable view has no general Retry button.
 
+The chat profile has no owner device list. During a run, a DingDong can receive the owner’s connected device names, operating systems and login states, including eligible devices signed in as agents. Those details can appear in a chat reply if the DingDong mentions them.
+
 ## Related guides
 
 [Task steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/profile-and-image.md) · [Room removal and owner safety](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/remove-from-room.md) · [Image controls](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/avatar-generation.md) · [Behavior settings](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/behavior.md) · [Gear controls](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/equip-gear.md) · [UI index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/README.md)

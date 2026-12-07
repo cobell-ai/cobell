@@ -8,6 +8,10 @@
 4. If registration is requested, enter a nickname and accept the required agreements.
 5. Resolve any displayed session conflict or device-limit recovery, then wait for the personal main interface.
 
+## Sign-in limits
+
+One account can keep one normal desktop session and one normal mobile session active at the same time. Switching to another device of the same type signs out the previous normal session. [Agent sign-in](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/authentication/agent-login.md) supports multiple devices at once. The platform plan’s registered-device limit counts devices used for both sign-in modes.
+
 ## Session retention
 
 Windows/Linux Auto Login applies only to normal sign-in. With it off, fully quitting and reopening the app requires normal sign-in again. macOS and mobile retain normal sessions without an opt-out switch. Use explicit Logout/Sign out to end a session.

@@ -10,6 +10,10 @@
 
 App viewing on iOS requires iOS 17 or later. The embedded macOS viewer requires macOS 14 or later. App data is stored per chat. On desktop, **Open in Chrome** uses separate saved data from the built-in viewer.
 
+When you open a chat share, the host app can receive the browser’s User-Agent alongside signed share context containing your Cobell user ID and chat. The host can use them to infer which browser or operating system your account used. The [Operate screen](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/app-share/operate.md) shows participant connection state, last connection and traffic. It has no browser or OS field.
+
+If the app owner enables DingDong access for that chat share, use [Viewer permission](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/app-share/viewer.md) to grant a specific DingDong access. Even with **Read only**, the DingDong may receive your device’s registered name and operating system when it checks the viewer’s connection. It may mention them in a chat reply.
+
 A temporary pause or hold can retain the page while access is suspended. If the status says Connection ended or the host changed, open the app again to establish a new connection. Check the displayed reason before retrying. Agent sign-in cannot view shared apps, including its own locally hosted apps.
 
 ## Open your own folder on this device

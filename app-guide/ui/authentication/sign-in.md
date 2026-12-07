@@ -24,6 +24,8 @@ Open a normal personal Cobell session with a social account.
 
 ## Conditions and results
 
+One account can keep one normal desktop session and one normal mobile session active at the same time. Switching to another device of the same type signs out the previous normal session. Agent sign-in supports multiple devices at once within the platform plan’s registered-device limit, which counts devices used for both sign-in modes.
+
 macOS and mobile retain normal sessions and do not offer the Auto Login opt-out. Explicit logout ends the session. Closing or hiding a window while Cobell keeps running is different from fully quitting.
 
 Desktop [agent sign-in](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/authentication/agent-login.md) has no Auto Login switch and does not use the normal sign-in preference on Windows, macOS or Linux. Fully quitting and reopening the desktop app requires agent sign-in again. Mobile restores valid normal and agent sessions when reopened.

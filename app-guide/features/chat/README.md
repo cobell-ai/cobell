@@ -1,5 +1,7 @@
 # Friends, rooms and messages: features index
 
+The connection details available in a chat depend on the feature. See [P2P file offers](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/p2p-files.md), [collaborative editing](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/collaborative-edit.md), [DingDong profiles and replies](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/profile-and-image.md), and [App Share viewers](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/app-share/viewer.md).
+
 Friend requests, chat lists, invitations, room settings, messages, threads and attachments.
 
 | Guide | Search terms |

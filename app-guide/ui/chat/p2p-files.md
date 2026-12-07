@@ -14,7 +14,7 @@ Send a file as a transfer offer and track the recipient’s acceptance.
 |---|---|
 | Send P2P file | Opens the file picker on desktop or mobile. |
 | Accept / Reject | Receiver chooses whether to transfer to the eligible device. |
-| Peer status rows | Waiting, accepted, transferring, completed, rejected or failed for each peer. |
+| Recipient status rows | On the sending device, a computer or phone icon shows the offer’s desktop or mobile target for each recipient. The status label shows whether the transfer is waiting, accepted, in progress, completed, rejected or failed. |
 | Countdown / Expired | Shows the offer’s remaining acceptance window. |
 | Another device notice | Identifies an offer not intended for this device. |
 

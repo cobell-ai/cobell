@@ -11,11 +11,14 @@
 | Desktop Minimize | Retains the viewer as a floating chip. Click the chip to restore; drag it to move. |
 | Desktop Show icon only / Color | Collapses the floating chip; hover the icon for its color menu. |
 | Desktop Open in Chrome | Opens Chrome with separate app data from the built-in viewer. |
+| Viewer permission | When the app owner allows it for this chat share, grant a DingDong **Read only**, **Click and type**, or **Full control and JavaScript**. With any of these permissions, the DingDong may receive the viewer’s registered device name and OS when it checks the connection, if those details are available. It may mention them in a chat reply. |
 | Desktop Close / mobile Close connection | Ends the viewer connection. |
 | Mobile Back | Leaves the viewer page while retaining the connection. Reopen it under Apps → Open connections. |
 | Status overlay | Displays pause, hold, offline, limit or terminal-connection reasons. |
 
 Normal sign-in is required for shared and local viewing. The iOS viewer requires iOS 17 or later. The embedded macOS viewer requires macOS 14 or later. Open in Chrome is available on desktop.
+
+The access warning indicates that a DingDong can view or interact with the page, depending on the permission. In the dedicated App Share Chrome profile, permissions apply to all web tabs in that profile, including tabs you open yourself.
 
 [Viewer steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/app-share/viewer.md) · [App Share index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/app-share/README.md)
 
