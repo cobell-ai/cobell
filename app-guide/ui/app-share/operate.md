@@ -11,7 +11,7 @@
 | Room sharing switch | Enables or disables this app in that chat. |
 | Allow DingDong access to viewers | Lets viewers of this app in this chat grant access to a DingDong. Each viewer chooses the DingDong and permission level. |
 | Block access / Unblock; mobile Allow access | Changes one participant's access through that chat's share. |
-| Usage | Shows plan, monthly traffic, active apps, this app’s connected users and concurrent users across all apps. Compare monthly traffic with the included allowance to see when extra traffic can use the owner’s Credits. |
+| Usage | Shows plan, monthly traffic, active apps, this app’s connected users and concurrent users across all apps. Monthly traffic covers App Share and live browser broadcasts. Compare it with the included allowance to see when extra traffic can use the owner’s Credits. |
 | Participant details | Shows connection state, last connection and received/sent traffic. This screen has no viewer browser or OS field. |
 | Settings / Change host | Opens app settings or selects an existing desktop binding. Desktop also has This device's binding. |
 | Refresh | Updates operation and connection data. |
