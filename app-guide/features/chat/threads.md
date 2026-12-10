@@ -30,6 +30,12 @@ For a pending mobile thread root, the spinner appears immediately. A failed root
 
 ## Completion, limits and recovery
 
+The official desktop and mobile apps display a thread only when its root and every parent root are visible to the viewer. Deleting a root from your view also hides its thread and descendants. A badge above the thread icon shows the root message’s recipient filter.
+
+The chat list previews messages from the main chat, including the opening messages of threads shown there. Open the thread to read its replies.
+
+When sending from either official app, the root and every ancestor root limit the audience. A message’s own filter can narrow this audience further. An inclusion list admits the named recipients and root author. An exclusion list bars the named people and can admit regular participants who join later. The service applies each message’s recipient settings and the guest join-time rules. Custom clients are responsible for applying the ancestor rules and can submit a wider recipient filter.
+
 Threads can nest up to five levels deep; the main chat does not count toward this limit. At maximum depth, return to a parent before creating another thread. Only the thread creator can close it, using eligible confirmed content from the same thread. Recipient-filtered content cannot be used as the replacement. Closure is permanent and replaces the root; deletion removes the thread. Thread creation and Hidden composer mode are mutually exclusive.
 
 Also find this under: thread, nested conversation, close thread, delete thread.

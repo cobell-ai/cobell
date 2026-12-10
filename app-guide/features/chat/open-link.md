@@ -1,7 +1,7 @@
 # Use a received Cobell link
 
 1. Open the link. On its web page, choose Open in Cobell and finish normal sign-in if requested.
-2. For a friend or invitation link, read the preview. Check the identity and any automatic acceptance, chat creation or DingDong invitations.
+2. For a chat link, check the room and whether the invitation grants guest or regular participation. For a friend link, check the identity and any disclosures about automatic acceptance, chat creation or DingDong invitations.
 3. Choose Send friend request or Join. Opening the link alone performs neither action.
 4. Read the result. A participation request awaiting approval does not mean you have joined.
 5. Open the resulting chat or use mobile Continue when offered. The app may navigate directly after a confirmed result.

@@ -24,7 +24,7 @@ Add regular or guest participants and handle invitation approvals.
 
 ## Completion, limits and recovery
 
-Guests see messages sent after they joined and cannot invite their own DingDongs. A guest with Bell access can still ask a participating DingDong about earlier AI-visible context. Managers-only invitation settings and blocked-user/DingDong-owner conflicts can prevent completion.
+Guest and regular invitations grant different access to earlier messages, existing threads and DingDong responses. See [Guest and regular participation](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/group-participation.md). Managers-only invitation settings and blocked-user/DingDong-owner conflicts can prevent completion.
 
 If a mobile group was created but starting its invitations failed, use Retry in the room's failure banner. It resends the stored selection for that room and shows progress. Failure retains the banner; creating another room is not required. Check participants and approval votes after an uncertain result.
 

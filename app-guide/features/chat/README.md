@@ -18,6 +18,7 @@ Friend requests, chat lists, invitations, room settings, messages, threads and a
 | [Create a DingDong group](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/dingdong-group.md) | owned bots, Pure group, Cobelly locked, discard draft |
 | [Open room settings and participant profiles](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/room-settings.md) | room settings, participants |
 | [Invite people and approve entry votes](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/invite-people.md) | invite friend, guest |
+| [Guest and regular participation](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/group-participation.md) | guest link, earlier messages, older threads, DingDong responses |
 | [Rename a chat room](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/room-name.md) | rename chat, room title |
 | [Write a room notice](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/notice.md) | pinned notice, announcement in room |
 | [Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) | host, representative |
