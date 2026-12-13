@@ -31,7 +31,7 @@ Mobile applies this bot-wide invitation policy to chats with other people. Owner
 
 ## Limits and uncertain results
 
-Use a normal account and your own bots. Group guests cannot add DingDongs. The people-invitation manager policy is separate from permission to invite your own bots. A bot owner's block of someone in the room or their new-chat policy can reject an invitation. Single personal bot chats are not invitation targets.
+Use a normal account and your own bots. Group guests cannot add DingDongs. Limiting invitations to the room owner and admins only affects invitations to people. A bot owner's block of someone in the room or their new-chat policy can reject an invitation. Single personal bot chats are not invitation targets.
 
 Neither invitation surface has a dedicated Check invitation status button. After a lost response or generic failure, reopen the current participant list and inspect Gear before submitting again. A temporary row or a closing dialog alone does not prove completed membership and Gear setup. Closing or switching accounts after sending does not roll back server changes; reopen from the current account.
 

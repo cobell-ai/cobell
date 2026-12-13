@@ -1,36 +1,36 @@
-# Manage representatives, managers and kicked users
+# Manage room ownership, admins and kicked users
 
 Manage participation roles in a group you are authorized to administer.
 
 ## Start here
 
-**Desktop:** Chat Room Settings → Room Management; participant profiles also expose permitted role actions.
+**Desktop:** Chat Room Settings → Room Management. Participant profiles also show the actions available to you.
 
-**Mobile:** Room settings → Roles → Representative, Managers or Kicked Users.
+**Mobile:** Chat Room Settings → Roles → Owner, Admins or Kicked List.
 
 ## Desktop steps
 
 1. Open Chat Room Settings → Room Management.
-2. Select the representative or manager control and choose the person.
-3. Review and confirm the role change.
-4. Use participant profiles for permitted Kick, Appoint or Dismiss actions.
+2. To transfer ownership, select the name next to Owner, choose a participant and select Transfer.
+3. To change who can help manage the room, select the count next to Admins and update the selection.
+4. Participant profiles offer Kick, Make admin, Remove as admin and Transfer ownership when available.
 5. Open Kicked List and Unkick when re-entry should be allowed.
 
 ## Mobile steps
 
-1. Open room settings → Roles.
-2. Use Representative to choose a successor, or Managers to adjust the manager selection.
-3. Save/confirm the offered action.
-4. Use Kicked Users → Restore for permitted re-entry.
+1. Open Chat Room Settings → Roles.
+2. Open Owner, select a participant and choose Transfer ownership. Review the name before selecting Transfer.
+3. Open Admins to add or remove admins, then tap Done.
+4. Use Kicked List → Remove ban to allow someone to rejoin.
 
 ## Completion, limits and recovery
 
-Role changes require the corresponding authority. A representative may need to appoint another person before leaving. Removing a human owner also affects their invited DingDongs; previous messages are not automatically deleted.
+The room owner must transfer ownership before leaving. Removing a participant also removes the DingDongs they invited. Earlier messages remain in the room.
 
-Also find this under: host, representative, manager, kick, restore user, invite restrictions.
+Also find this under: owner, admin, kick, restore user, invite restrictions.
 
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/roles.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/README.md)
 
-Reviewed: 2026-10-03. UI labels use the English app language.
+Reviewed: 2026-12-14. UI labels use the English app language.

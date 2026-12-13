@@ -1,6 +1,6 @@
 # Resolve owned chats before deleting an account
 
-Transfer each group’s representative role or close the group before continuing deletion.
+Transfer ownership of each group chat you own or delete it before continuing with account deletion.
 
 ## Start here
 
@@ -12,7 +12,7 @@ Transfer each group’s representative role or close the group before continuing
 
 1. Start Profile → Delete Account.
 2. When owned chats block deletion, open their resolution dialog.
-3. Choose a new representative or delete each group.
+3. For each group chat, choose a new owner or delete the chat.
 4. Review and confirm changes, then continue the eligibility check.
 
 ## Mobile steps
@@ -26,7 +26,7 @@ Transfer each group’s representative role or close the group before continuing
 
 These actions take effect immediately. Closing a group affects every participant. Cancelling account deletion does not reverse transfers or closures. If a result is uncertain, refresh ownership before choosing another action.
 
-Also find this under: owned rooms, representative, transfer before deletion.
+Also find this under: owned rooms, room owner, transfer before deletion.
 
 ## Related guides
 

@@ -14,7 +14,7 @@ Review prerequisites, verify your account and explicitly request deletion.
 |---|---|
 | Eligibility check | Reports active subscriptions, pending payments or unresolved ownership. |
 | Subscription / payment management / Retry | Opens relevant billing controls for a blocking subscription/payment, then rechecks eligibility. |
-| Manage owned group chats | Resolves representative ownership before continuing. |
+| Manage owned group chats | Lets you transfer ownership or delete group chats before continuing. |
 | Provider verification | Confirms the original Google or Apple account. |
 | Continue / Cancel verification | Advances from the warning to verification or cancels pending verification where offered. |
 | Confirmation text | Enter DELETE exactly as displayed. |

@@ -1,30 +1,30 @@
-# Manage representatives, managers and kicked users: screen reference
+# Manage room ownership, admins and kicked users: screen reference
 
 Manage participation roles in a group you are authorized to administer.
 
 ## Open this screen
 
-**Desktop:** Chat Room Settings → Room Management; participant profiles also expose permitted role actions.
+**Desktop:** Chat Room Settings → Room Management. Participant profiles also show the actions available to you.
 
-**Mobile:** Room settings → Roles → Representative, Managers or Kicked Users.
+**Mobile:** Chat Room Settings → Roles → Owner, Admins or Kicked List.
 
 ## Controls
 
 | Control or area | Location and behavior |
 |---|---|
-| Representative / Delegate Representative | Transfers the representative role. |
-| Manager / Managers | Appoints or dismisses permitted managers. |
-| Only admins/managers can invite | Restricts human invitations. |
-| Kick / Remove Participant | Removes a human; removing an owner can remove their DingDongs. |
-| Kicked List / Kicked Users | Reviews removed participants. |
-| Unkick / Restore | Allows an eligible kicked person to rejoin when invited. |
+| Owner / Transfer ownership | The current owner chooses a participant and confirms the transfer. |
+| Admins | The room owner can give or remove admin access. |
+| Only the owner and admins can invite people | Restricts who can invite people. This setting does not affect DingDong invitations. |
+| Kick | Removes the selected participant and the DingDongs they invited. |
+| Kicked List | Reviews removed participants. |
+| Unkick (desktop) / Remove ban (mobile) | Allows an eligible kicked person to rejoin when invited. |
 
 ## Conditions and results
 
-Role changes require the corresponding authority. A representative may need to appoint another person before leaving. Removing a human owner also affects their invited DingDongs; previous messages are not automatically deleted.
+The room owner must transfer ownership before leaving. Removing a participant also removes the DingDongs they invited. Earlier messages remain in the room.
 
 ## Related guides
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) · [UI index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/README.md)
 
-Reviewed: 2026-10-03. UI labels use the English app language.
+Reviewed: 2026-12-14. UI labels use the English app language.

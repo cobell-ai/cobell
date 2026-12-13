@@ -39,7 +39,7 @@ Select owned bots, review Gear, then invite them into one existing room.
 
 ## Conditions and recovery
 
-Group guests cannot add bots. Cobelly and single personal bot chats are excluded. People-invitation manager restrictions are a separate policy. The bot's block list and new-chat policy can reject an invitation.
+Group guests cannot add bots. Cobelly and single personal bot chats are excluded. Limiting invitations to the room owner and admins only affects invitations to people. The bot's block list and new-chat policy can reject an invitation.
 
 Desktop's current picker also locks an owner-only multi-DingDong candidate when its invitation policy is off. Mobile bypasses that policy for owner-only multi-DingDong rooms. Existing memberships are not removed by changing the policy.
 

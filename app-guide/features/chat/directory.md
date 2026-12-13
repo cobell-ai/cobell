@@ -39,7 +39,7 @@ On mobile, room search ignores surrounding spaces and letter case. It searches t
 
 Mobile keeps separate room pin orders for All, friend Direct/Group and DingDong Direct/Group. Friends and the DingDong list have their own pins. Reorder visible pinned results and check the displayed order after saving. If saving fails, use the offered Retry and confirm the result.
 
-Mobile Leave chat is unavailable for Cobelly, blocked or unsupported rooms and group representatives. If leaving is uncertain, use Check status; use Retry when cleanup is offered. Reopen current room controls after account or access changes. Use a load-error Retry when shown; an empty search result alone does not mean loading failed.
+Mobile Leave chat is unavailable for Cobelly, blocked or unsupported rooms and group owners. If leaving is uncertain, use Check status; use Retry when cleanup is offered. Reopen current room controls after account or access changes. Use a load-error Retry when shown; an empty search result alone does not mean loading failed.
 
 ## Mobile full lists from Home
 

@@ -24,7 +24,7 @@ Add regular or guest participants and handle invitation approvals.
 
 ## Completion, limits and recovery
 
-Guest and regular invitations grant different access to earlier messages, existing threads and DingDong responses. See [Guest and regular participation](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/group-participation.md). Managers-only invitation settings and blocked-user/DingDong-owner conflicts can prevent completion.
+Guest and regular invitations grant different access to earlier messages, existing threads and DingDong responses. See [Guest and regular participation](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/group-participation.md). The room owner can limit invitations to the owner and admins. A block involving a participant or a DingDong owner can also prevent an invitation.
 
 If a mobile group was created but starting its invitations failed, use Retry in the room's failure banner. It resends the stored selection for that room and shows progress. Failure retains the banner; creating another room is not required. Check participants and approval votes after an uncertain result.
 
@@ -34,6 +34,6 @@ Also find this under: invite friend, guest, entry approval, vote, roster.
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/invite-people.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/README.md)
 
-[Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) · [Invite your DingDong into a chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/invite-to-room.md)
+[Manage room ownership, admins and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) · [Invite your DingDong into a chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/invite-to-room.md)
 
 Reviewed: 2026-10-24 (mobile post-creation invitation retry only). UI labels use the English app language.

@@ -1,6 +1,6 @@
 # Resolve owned chats before deleting an account: screen reference
 
-Transfer each group’s representative role or close the group before continuing deletion.
+Transfer ownership of each group chat you own or delete it before continuing with account deletion.
 
 ## Open this screen
 
@@ -12,8 +12,8 @@ Transfer each group’s representative role or close the group before continuing
 
 | Control or area | Location and behavior |
 |---|---|
-| Owned group chats list | Lists unresolved representative-owned groups. |
-| Transfer ownership | Selects an eligible new representative. |
+| Owned group chats list | Lists the group chats you still own. |
+| Transfer ownership | Selects an eligible participant as the new room owner. |
 | Delete this chat | Closes the group for everyone. |
 | Review changes / Confirm changes | Applies selected transfers and closures. |
 | Refresh / Load more chats | Checks additional or changed ownership. |

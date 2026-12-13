@@ -35,6 +35,6 @@ Also find this under: room settings, participants, gear icon, chat configuration
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-settings.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/README.md)
 
-[Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) · [Hide, leave, close or clear a chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/room-lifecycle.md)
+[Manage room ownership, admins and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md) · [Hide, leave, close or clear a chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/room-lifecycle.md)
 
 Reviewed: 2026-10-24 (desktop All settings entry, switching and avatar routing). UI labels use the English app language.

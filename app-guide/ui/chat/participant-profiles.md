@@ -18,7 +18,7 @@ Inspect a person’s relationship, available chats and room-specific actions.
 | Create New Room / New Group Chat | Starts an eligible chat from the profile. |
 | Send Friend Request / Request sent | Handles the friendship request. |
 | Unfriend / Block / Unblock | Opens relationship-impact confirmation. |
-| Kick / manager / representative actions | Conditional room administration. |
+| Kick / Make admin / Remove as admin / Transfer ownership | Available actions depend on your role and the selected participant. |
 | My DingDongs in this chat / Invite DingDong | Own-profile dialog controls for your bots. |
 | Refresh / Back / Close | Reloads or returns from the profile. |
 

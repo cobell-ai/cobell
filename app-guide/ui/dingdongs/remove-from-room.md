@@ -46,7 +46,7 @@ If the active room was confirmed removed, the content returns to the personal ch
 
 ## Availability and effects
 
-Single personal bot chats and Cobelly have no bot-removal action. Multi-DingDong personal and one-to-one-with-bots rooms allow removal of your own eligible bots. In groups, members can remove their own bots; representative/manager permissions govern other targets. Managers cannot remove the representative or the representative's bots. Human self-removal is not offered here.
+Single personal bot chats and Cobelly have no bot-removal action. Multi-DingDong personal and one-to-one-with-bots rooms allow removal of your own eligible bots. In groups, members can remove their own bots. Only the room owner and admins can remove other participants’ bots. Admins cannot remove the room owner or the room owner's bots. Human self-removal is not offered here.
 
 Removing one bot keeps the owned Pure. Removing a human also removes their bots from this room. Blocking acts on the human account, affects messages from that owner and their bots and can remove friendship. Unblocking does not reopen closed direct chats. For full relationship effects, see the linked safety guide.
 

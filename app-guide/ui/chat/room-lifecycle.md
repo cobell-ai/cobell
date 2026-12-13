@@ -25,7 +25,7 @@ For an eligible room, Chat also offers Leave chat by swiping the row left in Eng
 
 Clearing data does not stop new messages. Hiding is reversible through Hidden Chats. Leaving can require an invitation to rejoin. Closing is for everyone; saved history becomes read only. Do not treat these controls as interchangeable.
 
-The mobile list's Leave chat shows the room name and asks for Cancel or Leave chat. The action is absent for Cobelly, blocked or unsupported rooms and group representatives; an active group participant is required. If the result is uncertain, the notice's Check status opens room settings to inspect it. If leaving succeeded but local cleanup remains, Retry retries that cleanup. A generic failure notice does not confirm that the room was left. Reopen the current controls if the account, room or page changed while confirming.
+The mobile list's Leave chat shows the room name and asks for Cancel or Leave chat. The action is absent for Cobelly, blocked or unsupported rooms and group owners; an active group participant is required. If the result is uncertain, the notice's Check status opens room settings to inspect it. If leaving succeeded but local cleanup remains, Retry retries that cleanup. A generic failure notice does not confirm that the room was left. Reopen the current controls if the account, room or page changed while confirming.
 
 ## Related guides
 
@@ -33,6 +33,6 @@ The mobile list's Leave chat shows the room name and asks for Cancel or Leave ch
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/room-lifecycle.md) · [UI index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/README.md)
 
-[Restore a hidden chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/hidden-rooms.md) · [Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md)
+[Restore a hidden chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/hidden-rooms.md) · [Manage room ownership, admins and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md)
 
 Reviewed: 2026-10-24 (mobile list-leave entry, confirmation and result controls; other lifecycle guidance retained). UI labels use the English app language.

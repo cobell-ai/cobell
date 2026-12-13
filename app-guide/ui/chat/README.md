@@ -18,7 +18,7 @@ Friend requests, chat lists, invitations, room settings, messages, threads and a
 | [Invite people and approve entry votes](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/invite-people.md) | invite friend, guest |
 | [Rename a chat room](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-name.md) | rename chat, room title |
 | [Write a room notice](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/notice.md) | pinned notice, announcement in room |
-| [Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/roles.md) | host, representative |
+| [Manage room ownership, admins and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/roles.md) | owner, admin |
 | [Hide, leave, close or clear a chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-lifecycle.md) | delete chat, clear history |
 | [Restore a hidden chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/hidden-rooms.md) | unhide chat, missing room |
 | [Send messages, mentions and replies](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/send-reply.md) | message composer, mention |

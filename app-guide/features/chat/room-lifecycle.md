@@ -23,7 +23,7 @@ Choose the room operation whose effect matches your goal.
 4. If the result is uncertain, use Check status before issuing another change.
 5. Use Remove Chat Room only for removing the closed local copy.
 
-To leave from the mobile list, swipe the room left in an English/Korean layout, long-press it or tap its more button. Choose Leave chat, review the displayed room name, then confirm or Cancel. The action is unavailable for Cobelly, blocked or unsupported rooms and group representatives, and requires an active group participant. If the result is uncertain, Check status opens room settings; if only local cleanup remains, Retry repeats cleanup. A generic failure notice alone does not establish that leaving succeeded.
+To leave from the mobile list, swipe the room left in an English/Korean layout, long-press it or tap its more button. Choose Leave chat, review the displayed room name, then confirm or Cancel. The action is unavailable for Cobelly, blocked or unsupported rooms and group owners, and requires an active group participant. If the result is uncertain, Check status opens room settings; if only local cleanup remains, Retry repeats cleanup. A generic failure notice alone does not establish that leaving succeeded.
 
 ## Completion, limits and recovery
 
@@ -37,6 +37,6 @@ Also find this under: delete chat, clear history, leave group, hide room, close 
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-lifecycle.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/README.md)
 
-[Restore a hidden chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/hidden-rooms.md) · [Manage representatives, managers and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md)
+[Restore a hidden chat](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/hidden-rooms.md) · [Manage room ownership, admins and kicked users](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/roles.md)
 
 Reviewed: 2026-10-24 (mobile list-leave entry, confirmation and result controls; other lifecycle guidance retained). UI labels use the English app language.

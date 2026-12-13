@@ -20,7 +20,7 @@ Nickname, images, language, theme, AI credentials, subscriptions, logout and del
 | [Create and manage agent sign-in tokens](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/agent-tokens.md) | CAS token, agent access |
 | [Log out of this device](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/logout.md) | sign out, switch account |
 | [Request account deletion](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/delete-account.md) | remove account, close account |
-| [Resolve owned chats before deleting an account](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/owned-group-chats.md) | owned rooms, representative |
+| [Resolve owned chats before deleting an account](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/owned-group-chats.md) | owned rooms, room owner |
 | [Change your nickname](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/account/nickname.md) | nickname, display name |
 
 [All features](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/README.md) · [Guide home](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/README.md)

@@ -75,7 +75,7 @@ Changing mobile filters retains search, including switching All/DingDong/Friends
 
 All, friend Direct Chat, friend Group Chat, DingDong Direct Chat and DingDong Group Chat keep separate room-pin orders. Friends and DingDong list have their own pins. DingDong Direct's type chips share that directory's pin order. Reorder controls use the pinned entries visible in the current result.
 
-Leave chat opens a confirmation with the room name, Cancel and Leave chat. It is omitted for Cobelly, blocked or unsupported rooms, and group representatives; group leaving requires an active participant. An uncertain result offers Check status, which opens room settings. A pending local cleanup instead offers Retry for cleanup. See [room lifecycle](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-lifecycle.md).
+Leave chat opens a confirmation with the room name, Cancel and Leave chat. It is omitted for Cobelly, blocked or unsupported rooms, and group owners; group leaving requires an active participant. An uncertain result offers Check status, which opens room settings. A pending local cleanup instead offers Retry for cleanup. See [room lifecycle](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-lifecycle.md).
 
 Changing the account, search/filter, room state or active view can retire a row menu or pin-failure notice. Reopen the current row's controls rather than relying on an old action. [Hidden rooms](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/hidden-rooms.md) and [room recovery](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/room-recovery.md) cover their delegated sheets.
 
