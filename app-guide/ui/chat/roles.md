@@ -6,16 +6,16 @@ Manage participation roles in a group you are authorized to administer.
 
 **Desktop:** Chat Room Settings → Room Management. Participant profiles also show the actions available to you.
 
-**Mobile:** Chat Room Settings → Roles → Owner, Admins or Kicked List.
+**Mobile:** Chat Room Settings → Roles → Owner or Admins. Open Chat Room Settings → Settings → Kicked List to manage bans.
 
 ## Controls
 
 | Control or area | Location and behavior |
 |---|---|
 | Owner / Transfer ownership | The current owner chooses a participant and confirms the transfer. |
-| Admins | The room owner can give or remove admin access. |
+| Admins | The room owner and admins can give or remove admin access from room settings. |
 | Only the owner and admins can invite people | Restricts who can invite people. This setting does not affect DingDong invitations. |
-| Kick | Removes the selected participant and the DingDongs they invited. |
+| Kick | Removes the selected regular participant and the DingDongs they invited. Remove admin access before kicking an admin. |
 | Kicked List | Reviews removed participants. |
 | Unkick (desktop) / Remove ban (mobile) | Allows an eligible kicked person to rejoin when invited. |
 

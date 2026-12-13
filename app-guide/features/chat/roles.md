@@ -6,7 +6,7 @@ Manage participation roles in a group you are authorized to administer.
 
 **Desktop:** Chat Room Settings → Room Management. Participant profiles also show the actions available to you.
 
-**Mobile:** Chat Room Settings → Roles → Owner, Admins or Kicked List.
+**Mobile:** Chat Room Settings → Roles → Owner or Admins. Open Chat Room Settings → Settings → Kicked List to manage bans.
 
 ## Desktop steps
 
@@ -21,9 +21,11 @@ Manage participation roles in a group you are authorized to administer.
 1. Open Chat Room Settings → Roles.
 2. Open Owner, select a participant and choose Transfer ownership. Review the name before selecting Transfer.
 3. Open Admins to add or remove admins, then tap Done.
-4. Use Kicked List → Remove ban to allow someone to rejoin.
+4. Return to Chat Room Settings and open Settings → Kicked List. Select Remove ban to allow someone to rejoin.
 
 ## Completion, limits and recovery
+
+The room owner and admins can give or remove admin access from room settings. They can kick regular participants. Remove admin access before kicking an admin.
 
 The room owner must transfer ownership before leaving. Removing a participant also removes the DingDongs they invited. Earlier messages remain in the room.
 
