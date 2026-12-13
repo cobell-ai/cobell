@@ -19,8 +19,8 @@ Set the Gear's KnowledgeBox file and shell policy.
 | Execution mode | Sandboxed follows the Gear's command policy. Unrestricted authorizes direct command execution through the Gear and hides the host and container runtime controls. |
 | Allow writes / Allow workspace writes | Controls KnowledgeBox file changes. Turning it off clears Git local changes and the host-runtime flags. Containers have a separate switch. |
 | Git permissions | Advanced settings separates local changes, fetch, push and discard. Workspace writes must be on to edit these switches. |
-| Host runtime switches | Advanced Sandboxed controls for Python, JavaScript, C#, Dart, Go and Rust. They require workspace writes. |
-| Container runtime / image fields | Advanced Sandboxed controls for container permission, languages and images. Containers default on for Dart and Go in new Gear. |
+| Host runtime switches | Advanced Sandboxed controls for Python, JavaScript, C#, C++, Go and Rust. They require workspace writes. |
+| Container runtime / image fields | Advanced Sandboxed controls for container permission, languages and images. Containers default on for all six languages in new Gear. |
 | Desktop Save / Cancel / close | Save validates, submits the Gear update and closes the dialog. Cancel/close discard its unsaved draft. Closing after Save is not proof that the network write was acknowledged. |
 | Mobile Save / Back | Save sends a changed policy and leaves after success. Back with a dirty draft asks to keep editing or discard; saving blocks conflicting navigation. |
 | Mobile Check saved settings / Retry | Reloads saved policy after uncertainty or a failed initial read. Check saved settings keeps edits and does not send another save. |
@@ -33,7 +33,7 @@ These file tools extract text. Page layout, images, embedded files and OCR are o
 
 ## Conditions and results
 
-New Gear defaults to Sandboxed, workspace writes on, Git local changes and fetch on, Git push and discard off, host-language flags off, approval timeout on at 60 seconds, and containers on for Dart and Go.
+New Gear defaults to Sandboxed, workspace writes on, Git local changes and fetch on, Git push and discard off, host-language flags off, approval timeout on at 60 seconds, and containers on for all six languages.
 
 To disable containers, expand Advanced settings in Sandboxed mode, turn off the container switch, and save. Workspace writes are required to export container changes into KnowledgeBox.
 

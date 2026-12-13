@@ -20,7 +20,7 @@ These file tools extract text. Page layout, images, embedded files and OCR are o
 2. Set Continue after approval timeout and a valid 1–86,400-second value. Default is enabled at 60 seconds. Expiry skips the unanswered command; it does not approve it. Off keeps waiting.
 3. In Sandboxed mode, set Allow writes. Turning writes off also clears Git writes and host-language flags, while container permission remains separate.
 4. Expand Advanced settings to change the execution mode or Git permissions. In Sandboxed mode, this section also shows host-runtime and container settings.
-5. Review the runtime guide before enabling host languages or changing container settings. Containers default to enabled with Dart and Go selected.
+5. Review the runtime guide before enabling host languages or changing container settings. Containers default to enabled with all six languages selected.
 6. Press Save. It submits the update and closes this desktop dialog; reopen and check saved values if the request failed or its result is uncertain. Cancel/close before Save discard the dialog's draft.
 
 ## Mobile steps
@@ -33,7 +33,7 @@ These file tools extract text. Page layout, images, embedded files and OCR are o
 
 ## Completion, limits and recovery
 
-New Gear defaults to Sandboxed, workspace writes on, approval timeout on at 60 seconds, and containers enabled for Dart and Go. Git local changes and fetch default on. Git push, discard, and host-language flags default off.
+New Gear defaults to Sandboxed, workspace writes on, approval timeout on at 60 seconds, and containers enabled for all six languages. Git local changes and fetch default on. Git push, discard, and host-language flags default off.
 
 For read-only file access, keep Sandboxed and turn writes off. Review separate shell approval requests before granting them, since an approved command can change files. Check the timeout field before saving. Execution requires an available permitted target and the DingDong's workspace.
 

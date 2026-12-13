@@ -11,9 +11,9 @@ Choose which language commands and desktop container runtimes this Gear permits.
 ## Desktop steps
 
 1. Review the target device and workspace. Host languages must be installed there; containers require Docker on a supported desktop.
-2. For host commands, allow workspace writes and choose Python, JavaScript, C#, Dart, Go or Rust. They execute on the host and can access files outside the workspace through code/toolchains; they are not container settings.
-3. For containers, review the separate Enable container runtime switch. It defaults on with Dart/Go; host switches default off.
-4. Select container languages independently. With container permission on, at least one must remain selected. Enabling an empty selection restores Dart/Go.
+2. For host commands, allow workspace writes and choose Python, JavaScript, C#, C++, Go or Rust. They execute on the host and can access files outside the workspace through code/toolchains; they are not container settings.
+3. For containers, review the separate Enable container runtime switch. It defaults on with all six languages; host switches default off.
+4. Select container languages independently. With container permission on, at least one must remain selected. Enabling an empty selection restores all six languages.
 5. Enter image overrides in the six fields if needed. See the screen reference for exact defaults. Blank images normalize to defaults; an image value alone does not enable its language or verify the image can run.
 6. Save the Gear policy to apply the selected runtime permissions and images.
 
@@ -30,7 +30,7 @@ Turning workspace writes off clears host languages and Git writes, but does not 
 
 After saving, check that the selected target has the language executable or Docker ready. The host and container controls are shown in Sandboxed mode.
 
-Also find this under: runtime permission, Docker, container images, host Python, Dart container, Go container.
+Also find this under: runtime permission, Docker, container images, host Python, C++ container, Go container.
 
 ## Related guides
 

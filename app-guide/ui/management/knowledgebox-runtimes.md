@@ -12,11 +12,11 @@ Keep host language commands separate from the Gear's desktop container policy.
 
 | Control or area | Location and behavior |
 |---|---|
-| Runtime commands / Shell language runtimes | Host switches for Python, JavaScript, C#, Dart, Go and Rust. All default off; editable only while workspace writes are allowed. Turning writes off clears them. |
+| Runtime commands / Shell language runtimes | Host switches for Python, JavaScript, C#, C++, Go and Rust. All default off; editable only while workspace writes are allowed. Turning writes off clears them. |
 | Host-runtime notice | Host language code, invoked scripts/toolchains/package managers and build steps can access or modify files outside the workspace. These switches do not run code inside Docker. |
-| Enable container runtime / Enable run_container on eligible desktops | Separate container permission. Defaults on, with Dart and Go selected. Turning it off keeps its runtime/image choices in the policy draft. |
-| Container Python / JavaScript / C# / Dart / Go / Rust | Independent from host-language switches. Editable while container permission is on. If enabling with no selected runtime, Dart/Go are selected. Trying to remove the last enabled runtime is rejected with a notice. |
-| Desktop image fields | Six direct fields for Python, JavaScript, C#, Dart, Go and Rust; editable while container permission is on. |
+| Enable container runtime / Enable run_container on eligible desktops | Separate container permission. Defaults on, with all six languages selected. Turning it off keeps its runtime/image choices in the policy draft. |
+| Container Python / JavaScript / C# / C++ / Go / Rust | Independent from host-language switches. Editable while container permission is on. If enabling with no selected runtime, all six languages are selected. Trying to remove the last enabled runtime is rejected with a notice. |
+| Desktop image fields | Six direct fields for Python, JavaScript, C#, C++, Go and Rust; editable while container permission is on. |
 | Mobile Container image overrides | Expands the six image fields. They can be prepared while container permission is off, provided the policy form is otherwise editable. |
 | Image text | Sets each runtime's image reference. Blank references are normalized to defaults rather than disabling a runtime. To reset explicitly, enter its default image below. Saving text does not pull/build an image or verify Docker readiness. |
 | Advanced settings | Expands or collapses the runtime controls in Sandboxed mode. |
@@ -29,7 +29,7 @@ Keep host language commands separate from the Gear's desktop container policy.
 | Python | `python:3-slim` |
 | JavaScript | `node:lts-slim` |
 | C# | `mcr.microsoft.com/dotnet/sdk:10.0` |
-| Dart | `dart:stable` |
+| C++ (g++) | `debian:trixie-slim` |
 | Go | `golang:1-bookworm` |
 | Rust | `rust:1-slim` |
 
