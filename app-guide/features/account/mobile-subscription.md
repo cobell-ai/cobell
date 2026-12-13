@@ -13,17 +13,17 @@ Platform Plan, AI Tier and External AI Slots are independent subscriptions with 
 1. Sign in to the intended personal Cobell account and open Mobile subscription.
 2. Refresh. If the store is not configured or products are unavailable, read the shown notice.
 3. Choose Platform Plan, AI Tier or External AI Slots, then select an option and review its price.
-4. Tap the price/Subscribe button, review Cobell's confirmation and Subscribe to continue to the store.
-5. Review the final store price, taxes and any immediate charge. Finish or cancel the store flow.
+4. Open the purchase details and choose the payment option. In the United States App Store storefront, iOS may offer Paddle alongside App Store billing. Choosing Paddle opens checkout in the browser.
+5. Review the final price, taxes and any immediate charge at checkout. Return to Cobell after paying with Paddle to check the purchase status.
 6. Wait for Subscription updated and check the account summary. Waiting for purchase confirmation is still pending.
 
 ## Restore or manage
 
-Use Restore purchases when an existing purchase is missing, a verification failed or the app asks for restoration before a change. Use Manage subscription to open store management where available. Return to Cobell and refresh the summary.
+Use Restore purchases to verify an App Store or Google Play purchase. Use Manage subscription to open the store's management screen or the Paddle customer portal for the selected product. For Paddle payments, use the receipt for refund requests and the portal to manage renewal and payment details. Return to Cobell and refresh the summary.
 
 ## Conditions and recovery
 
-Android and iOS use their respective stores. Controls depend on the configured catalog, platform, signed-in account and current subscription. When the store is not ready, the panel can show “Mobile purchases are not available yet”; refresh after store availability changes.
+Controls depend on the configured catalog, platform, signed-in account and current subscription. When the store is unavailable, refresh after its availability changes. If a Paddle checkout is pending, use the existing checkout or wait for its status to settle before paying for that product.
 
 An unavailable product or blank price cannot be purchased. A purchase owned by another Cobell account must be restored with that Cobell account. Use the original purchase platform until that product’s old subscription has fully ended. Store cancellation and backend confirmation are separate from closing this screen.
 

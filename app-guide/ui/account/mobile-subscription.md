@@ -16,10 +16,10 @@ Platform Plan, AI Tier and External AI Slots are independent subscriptions with 
 | Platform Plan / AI Tier / Bring Your Own AI | Opens the store offers for the selected product. |
 | Product slot summary | Shows the number of paid external AI slots and the usage multiplier for each slot. |
 | Price / Subscribe | Opens Cobell's confirmation for an available product with a known store price. |
-| Confirmation Subscribe / Cancel | Reviews plan, tier, slots and monthly price; Subscribe continues to the native store purchase flow, Cancel returns without launching it. |
+| Confirmation | Reviews the product and monthly price. The App Store or Google Play button opens the store purchase flow. Paddle opens browser checkout when offered for the United States App Store storefront. |
 | Terms / Privacy | Opens the legal reader when products are offered. |
 | Restore purchases | Restores store purchases for the signed-in account; also retries retained verification failures. Enabled only when the store is configured and no operation is busy. |
-| Manage subscription | Opens store subscription management when offered. Use the store's management flow for renewal/cancellation. |
+| Manage subscription | Opens management for the selected product in its store or the Paddle customer portal. |
 | Waiting for purchase confirmation | Verification is pending; another purchase is disabled. |
 | Subscription updated | The transaction was confirmed and the account summary refreshed. |
 | Back | Leaves the subscription page. |
@@ -30,7 +30,7 @@ External AI slots in Cobell have a monthly usage limit and no 5-hour or 7-day us
 
 An account can use up to 5 slots, each with a different credential. Google Play applies slot configuration changes at the next renewal. On the App Store, turn off auto-renewal and choose a new configuration after the current paid period ends.
 
-Android and iOS use their respective stores. Controls depend on the configured catalog, platform, signed-in account and current subscription. When the store is not ready, the panel can show “Mobile purchases are not available yet”; refresh after store availability changes.
+Controls depend on the configured catalog, platform, signed-in account and current subscription. After Paddle checkout, return to Cobell and check the subscription status. The customer portal manages Paddle renewal and payment methods.
 
 An unavailable product or blank price cannot be purchased. A purchase owned by another Cobell account must be restored with that Cobell account. Use the original purchase platform until that product’s old subscription has fully ended. Store cancellation and backend confirmation are separate from closing this screen.
 

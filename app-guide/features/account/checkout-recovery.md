@@ -6,7 +6,7 @@ Platform Plan, AI Tier and External AI Slots are independent subscriptions with 
 
 **Desktop:** Profile, Subscription Change or Payment Management can show Previous checkout. An active checkout opens Waiting for payment and a browser.
 
-**Mobile:** Use the separate mobile-store restoration flow.
+**Mobile:** Open Subscription & Payment to check a pending Paddle checkout on iOS. Use Restore purchases for App Store and Google Play transactions.
 
 ## Recover the existing attempt
 
