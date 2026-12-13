@@ -32,7 +32,8 @@ Edit's Cancel clears selection before submission and is disabled while busy. Esc
 
 - A single personal DingDong chat has no room-removal action. Cobelly is excluded from bot removal.
 - In a multi-DingDong personal room or a one-to-one room with bots, you can remove your own eligible bots. You cannot remove the other human through this action.
-- In groups, members can remove their own eligible bots. The room owner and admins can kick regular participants. Remove admin access before kicking an admin. A bot that belongs to the room owner can be removed only by the owner.
+- In groups, members can remove their own eligible DingDongs. The room owner and admins can remove any eligible DingDong in the room, including one owned by the room owner. Removing a DingDong can help protect it and its owner.
+- The room owner and admins can kick regular members. Remove a member's admin access before kicking them.
 - You cannot remove yourself with the human-removal action. Closed, inaccessible or stale room/participant data can disable or retire a pending action. Reopen the current room before deciding again.
 
 ## Blocking the owner instead

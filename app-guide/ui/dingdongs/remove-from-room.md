@@ -13,7 +13,7 @@ Choose between one room membership, the human owner's membership and the owner's
 | Control or area | Behavior |
 |---|---|
 | Desktop Remove DingDong | Confirms removal of only the selected bot from the current room. |
-| Desktop Kick Owner | Group-only action for another owner. Confirmation lists affected bots, which leave with that human. |
+| Desktop Kick Owner | In a group, the room owner and admins can use this action when the DingDong's owner is a regular member. The confirmation lists the DingDongs that leave with that person. |
 | Desktop Remove / Cancel | Confirms / abandons the displayed removal. |
 | Desktop Check participant status | Appears for an unconfirmed removal. Reads membership and reports targets absent or still present. Does not resend removal. |
 | Mobile Participants | Opens the current room's participant roster. |
@@ -46,7 +46,7 @@ If the active room was confirmed removed, the content returns to the personal ch
 
 ## Availability and effects
 
-Single personal bot chats and Cobelly have no bot-removal action. Multi-DingDong personal and one-to-one-with-bots rooms allow removal of your own eligible bots. In groups, members can remove their own bots. The room owner and admins can remove other participants’ bots. A bot that belongs to the room owner can be removed only by the owner. Remove admin access before kicking an admin. Use Leave chat to remove yourself from a room you can leave.
+Single personal bot chats and Cobelly have no bot-removal action. In personal chats with multiple DingDongs and one-to-one chats with bots, you can remove your own eligible DingDongs. In groups, members can remove their own eligible DingDongs. The room owner and admins can remove any eligible DingDong in the room, including one owned by the room owner. Remove a member’s admin access before kicking them. Use Leave chat to remove yourself from a room you can leave.
 
 Removing one bot keeps the owned Pure. Removing a human also removes their bots from this room. Blocking acts on the human account, affects messages from that owner and their bots and can remove friendship. Unblocking does not reopen closed direct chats. For full relationship effects, see the linked safety guide.
 
