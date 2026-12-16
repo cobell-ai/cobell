@@ -23,7 +23,7 @@ An unconfigured DingDong first requires [compatible Gear](https://raw.githubuser
 | Allow DingDong to edit its Memories | Owner setting, on by default. Applies to this DingDong across chats. See [Memory self-editing and locks](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/memory-self-edit.md). |
 | Auto Reply | Desktop Off/On; mobile Allowed/Not Allowed. On reveals reply scope, message interval and delay controls. Off hides those controls without clearing their saved values. |
 
-Questioner discusses open choices during work and proceeds when the direction is clear. Decider selects an approach and asks essential questions. Cobelly's settings and the Start/Home mode control edit the same saved mode. On desktop, its menu is disabled while loading or saving; Mode unavailable offers Retry with the mode choices disabled until loading succeeds. A failed mode save restores the earlier choice and shows an error.
+Questioner discusses open choices during work and proceeds when the direction is clear. Decider selects an approach and asks essential questions. Open Cobelly’s DingDong Settings in its chat to change the mode. Wait for the setting to save before your next request.
 
 ## Bell permissions and people
 
@@ -68,4 +68,4 @@ Desktop's lower DingDong Notification Hook, Mobile Notification Hook and Schedul
 
 [Equip a DingDong with Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/equip-gear.md) · [Schedule an automatic DingDong response](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/scheduler.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

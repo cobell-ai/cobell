@@ -1,37 +1,24 @@
-# Use Library prompts: screen reference
+# Library controls
 
-Review a template and send its prompt to Cobelly, with optional edits.
+Open Library on the desktop Start landing screen or on mobile Home. A Library link or the suggestion beside Cobelly opens one item for review.
 
-## Open this screen
-
-**Desktop:** Start → empty landing → Library.
-
-**Mobile:** Home → Library. A received Library link opens the identified template.
-
-## Controls
-
-| Control or area | Behavior |
+| Control or area | What happens |
 |---|---|
-| Category tabs | Switches prompt groups. Leaving a dirty edit requires resolving it first. |
-| Prompt list | Opens a template detail. |
-| Load more / Retry | Loads further entries or retries a failed initial/detail/page read. |
-| English title/body preview | Shows the canonical prompt that direct publication sends, even when the listing title is localized. Available on both platforms. |
-| Publish without edits / Publish this prompt | Sends the canonical English title/body to Cobelly. |
-| Edit and publish / Edit before publishing | Opens Title and Prompt fields initialized from canonical content. |
-| Title / Prompt | Accepts up to 256 / 65,536 characters. Both must be nonempty to publish. |
-| Publish / Publish to Cobell | Sends the reviewed edit. |
-| Cancel editing / Back / Esc | Leaves the edit/detail/list as applicable. Desktop also supports Esc. Dirty drafts require Keep editing or Discard. |
-| Check delivery | Desktop resolves an uncertain publication using the original submitted message. Editing is locked while delivery is uncertain. |
-| Copy link | Shares this template's public link; it does not publish the prompt. |
+| Category and item list | Browse localized titles, load more entries or retry a failed read. An unavailable translation falls back to English. |
+| Message to send | Shows the outgoing question or prompt. The suggestion and list title help you find the item. |
+| Discover Cobell | Offers a prepared answer. Editing is disabled. |
+| View guide | Reads the offline question and answer without sending a message. |
+| Send to Cobelly | For a guide, saves the question and prepared answer in one new thread. For an editable prompt, sends the reviewed body to request an AI response. |
+| Answer heading and examples | The heading identifies the topic. Read comparisons in the table and open a collapsed example for details. Chart values are illustrative. |
+| Edit | Changes the body of an editable prompt, up to 65,536 characters. A blank message cannot be sent. |
+| Cancel editing, Back or desktop Esc | Leave the current level. Keep editing preserves your draft. Discard abandons it. |
+| Copy link | Copies the location of the Library item. Draft edits stay private. |
+| Check delivery | Checks the original submission while edits are locked. Inspect any saved thread before sending again. |
 
-## Conditions and results
-
-Personal sign-in and a ready Cobelly are required. Publication creates a Cobelly request; it does not save a private Library template or overwrite the published item. Mobile opens the resulting thread after the message is accepted and can separately report an AI-command failure.
-
-Use Check delivery for the desktop uncertain state before creating a new request. A failed read/publication is not success. Opening a public link only opens the template for review.
+Reading or sending a prepared guide uses no AI allowance. To run an example, send a separate request. Normal AI usage and permission rules apply to that request.
 
 ## Related guides
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/navigation/library.md) · [Area index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/navigation/README.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

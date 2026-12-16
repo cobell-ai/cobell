@@ -16,7 +16,7 @@ Set how an owned DingDong responds in one room: mode, intelligence, intermediate
 4. Drag Intelligence Level from 1–7 and release to save it. The moving label is a preview until release.
 5. Choose whether to emit intermediate thinking messages: Show inner thoughts → Off/On on desktop; Show thinking and working messages → Show/Hide on mobile. Existing chat messages remain.
 
-Cobelly's Start/Home mode control uses the same saved setting. Wait for saving to finish before the next request. Desktop Mode unavailable → Retry reloads a failed mode read; it does not let you select a new mode until the read succeeds.
+Open Cobelly’s DingDong Settings in its chat to change the mode. Wait for the setting to save before your next request.
 
 ## Goal Mode
 
@@ -71,4 +71,4 @@ Also find this under: auto reply, intelligence level, mode, permissions, active 
 
 [Equip a DingDong with Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/equip-gear.md) · [Schedule an automatic DingDong response](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/routines-notifications/scheduler.md)
 
-Reviewed: 2026-10-24 (Bell permission and food-map sharing example). UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

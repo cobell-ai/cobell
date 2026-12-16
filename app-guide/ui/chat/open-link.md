@@ -15,8 +15,8 @@ Open a Cobell friend, chat-invitation or Library link from a browser or another 
 | Check status | Checks the original request when its result is unknown. The submit action stays disabled. |
 | Retry | Reloads an unavailable preview; it is separate from resubmitting a request. |
 
-Library links open the specified Library item. Publishing its prompt is a separate action. Expired, revoked, exhausted or otherwise inaccessible links cannot be used.
+Library links open the specified Library item. Sending to Cobelly is a separate action. Expired, revoked, exhausted or otherwise inaccessible links cannot be used.
 
 [Receiving steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/open-link.md) · [Recovery controls](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/link-recovery.md)
 
-Reviewed: 2026-10-23. Labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

@@ -1,26 +1,28 @@
-# Use Library prompts
+# Read a guide or start a Cobelly request
 
-## Select and publish
+Open **Start → Library** on desktop or **Home → Library** on mobile. Choose a category and an item. The suggestion beside Cobelly opens a specific item for review. Library shows a translation when available and falls back to English.
 
-1. Open Start → Library on desktop or Home → Library on mobile.
-2. Choose a category and template. Load more or retry a failed read as needed.
-3. Read the English title and prompt in the preview. Listing titles can be localized, but direct publication sends this canonical English content.
-4. Choose Publish without edits/Publish this prompt, or open Edit and publish/Edit before publishing.
-5. For edits, change Title and Prompt, then Publish. The limits are 256 and 65,536 characters; both fields must contain text.
-6. Continue the Cobelly conversation after the message is accepted.
+## Read Discover Cobell
 
-## Leave or share
+1. Review the question under **Message to send**. These questions have prepared answers and cannot be edited.
+2. Offline, choose **View guide** to read the saved answer on this device. Reading it creates no chat.
+3. Online, choose **Send to Cobelly** to keep the question and its titled answer together in a new thread. Expand the example for details. Tables compare settings and charts use example values.
+4. To try a task from an example, send your own request in the appropriate chat. Reading or sending the guide uses no AI allowance and performs none of the example actions. Follow-up questions can use AI.
 
-Back, Cancel editing or desktop Esc leaves the current level. Keep editing preserves a dirty draft; Discard abandons it. Copy link shares the published item's location. Recipients still choose whether to publish its prompt.
+For example, opening the guide about a meeting assistant leaves your DingDongs unchanged. To set one up, ask Cobelly separately and check its Gear and permissions.
 
-## Recover
+## Adapt an editable prompt
 
-Desktop Check delivery resolves uncertain publication with the original submitted message; editing stays locked until that state is resolved. Avoid creating a new copy while checking it. Mobile can accept the message but report a failed AI request separately; inspect the opened thread before repeating publication.
+Review the message or choose **Edit** to change the body. Leave at least one nonblank character and stay within 65,536 characters. **Send to Cobelly** sends the reviewed body. Edits stay out of the public Library.
 
-Publishing sends a Cobelly request. It does not replace the public Library item with your edit.
+**Copy link** shares the item's location. The recipient opens their own preview and decides whether to send. Back, **Cancel editing** or desktop Esc lets you leave. Choose **Keep editing** or **Discard** if prompted.
+
+## Check the outcome
+
+If delivery is uncertain, use **Check delivery** on the original request. Wait for confirmation before editing or submitting another copy. If the message was saved but the AI request failed, inspect the thread before trying again.
 
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/navigation/library.md) · [Area index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/navigation/README.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

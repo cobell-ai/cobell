@@ -1,6 +1,6 @@
 # Edit a message collaboratively
 
-Join a supported co-edit session and distinguish saving, leaving and ending it.
+To prepare a question together, switch off auto-reply for your DingDong first. Send a text message to the whole room without a recipient filter. Open the menu on that sent message to start co-editing. Saving updates the message. Ring the Bell separately when you want a reply.
 
 ## Start here
 
@@ -32,4 +32,4 @@ Also find this under: co-edit, shared editor, simultaneous edit, collaborative m
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/collaborative-edit.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/README.md)
 
-Reviewed: 2026-10-03. UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.

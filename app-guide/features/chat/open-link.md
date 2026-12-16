@@ -8,8 +8,8 @@
 
 If the policy changed, review the new preview before submitting again. If the action succeeded but account/chat data did not refresh, use Refresh account on desktop or Refresh data on mobile. If the result is unknown, use Check status for the original request instead of sending another one.
 
-A Library link opens its selected item. Read it and use its publishing controls only when you want to send the prompt to Cobelly; opening or copying the link does not publish it.
+A Library link opens a preview. Choose Send to Cobelly separately. A prepared guide saves its question and answer together. An editable prompt starts an AI request.
 
 [Screen controls](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/open-link.md) · [Manage links](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/shared-links.md) · [Library prompts](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/navigation/library.md)
 
-Reviewed: 2026-10-23.
+Reviewed: 2026-12-16. UI labels use the English app language.

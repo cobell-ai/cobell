@@ -1,6 +1,6 @@
 # Exclude messages from AI context: screen reference
 
-Keep a message visible to people while controlling whether DingDong can read it.
+Hiding keeps the message visible to its recipients and excludes it from chat history supplied to room DingDongs for future replies. Earlier requests and copies in other messages are unaffected. Translation and Rewrite can still process hidden text.
 
 ## Open this screen
 
@@ -31,4 +31,4 @@ For ordinary hidden messages, Show to AI requires a confirmed sent message, a wr
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/chat/hide-from-ai.md) · [UI index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/chat/README.md)
 
-Reviewed: 2026-10-24 (mobile message indicators and hide/show controls). UI labels use the English app language.
+Reviewed: 2026-12-16. UI labels use the English app language.
