@@ -42,8 +42,10 @@ Losing Wi-Fi/Booster or turning its permission off stops advanced sessions. If c
 
 If iOS offers **Retry profile reset**, complete the reset before starting the Browser. This clears that Browser's cookies and site data.
 
+A [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-broadcast.md) can come from a desktop Browser or an Android Browser started with Booster connected. You can watch from iOS.
+
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-runtime.md) · [Android Booster](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/android-booster.md) · [Browser policy](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-policy.md) · [Browser configuration](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md)
 
-Reviewed: 2026-11-25. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

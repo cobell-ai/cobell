@@ -20,7 +20,7 @@ The UI and Features indexes cover the following areas. Each topic contains deskt
 | DingDongs and responses | Pure and Cobelly, Gear assignment, Bell requests, questions and behavior settings |
 | Memory, Toolbox and Gear | Reusable instructions, variables, MCP connections, configuration and built-in Toolboxes |
 | KnowledgeBox and editors | Device folders, imports, links, file editing, recovery and editor preferences |
-| Devices and Browsers | Registration, execution devices, isolated browsers, access policies and Android Booster |
+| Devices and Browsers | Registration, execution devices, isolated browsers, live browser broadcasts, access policies and Android Booster |
 | Flow orchestration | Creation, canvas, nodes, connections, loops, validation, execution and history |
 | Routines and notifications | Scheduled responses, event hooks, Flow triggers, inbox and OS notifications |
 | Security, diagnostics and service status | Blocking, reports, local execution history, diagnostics and connection/update screens |

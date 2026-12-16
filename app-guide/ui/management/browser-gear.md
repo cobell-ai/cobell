@@ -33,10 +33,12 @@ Host/subdomain choices can appear when leaving an edited allowed-host field or s
 
 Desktop Save starts the update and closes the built-in configuration dialog before the server result. Reopen the saved Gear after it settles; an optimistic display can return to the prior state on failure. Cancel or Close before Save discards the draft. Mobile Save waits for the saved-value check; a failed initial read offers Retry. After an uncertain mobile save, use Check saved settings, which reads without repeating the write and can retain differing edits. Review those before saving again or discarding the draft.
 
+For a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-broadcast.md), check **Live screen stream** in the Browser and any separate Gear policy. Other approved Browsers used during the same task can appear too.
+
 ## Related guides
 
 [How to complete this task](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/management/browser-gear.md) · [UI index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/management/README.md)
 
 [Create and edit an isolated Browser](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md) · [Set Browser site access and permissions](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-policy.md)
 
-Reviewed: 2026-11-21. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

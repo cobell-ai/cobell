@@ -27,8 +27,10 @@ On iOS 18.4 or later, set domain rules for public HTTPS sites. Downloads follow 
 
 If a settings change is awaiting confirmation, runtime permissions can remain stricter than the saved settings. Use the offered reload/service Retry and recheck before assuming a relaxed permission is active.
 
+Enable **Live screen stream** for a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-broadcast.md). Check any separate Gear policy too. Allowing the action does not start sharing.
+
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-policy.md) · [Create/edit a Browser](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md) · [Approve Browsers in Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/management/browser-gear.md) · [Android Booster](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/android-booster.md)
 
-Reviewed: 2026-11-21. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

@@ -30,8 +30,10 @@ For an expired/failed pairing attempt, open a new Android pairing-code window an
 
 Advanced sessions stop when Wi-Fi/connection is lost or Booster permission is turned off. Mobile screen sharing is a separate system-approved session and needs no Booster. Mouse/keyboard control of the phone remains unavailable.
 
+Connect Booster before starting the Android Browser for a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-broadcast.md). Watching a broadcast from another device requires no Booster.
+
 ## Related guides
 
 [Task steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/android-booster.md) · [Runtime, browser window and downloads](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-runtime.md) · [Mobile screen sharing](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/screen-sharing.md)
 
-Reviewed: 2026-10-23. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

@@ -36,8 +36,10 @@ If the running-browser limit is reached, stop another local Browser or adjust th
 
 Losing Wi-Fi/Booster or turning its permission off stops advanced sessions. If cleanup cannot be confirmed, restart Cobell before starting that Browser again. Pending policy/deletion verification can block actions; use the offered service Retry/reload and inspect the current state before repeating work.
 
+A [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-broadcast.md) can come from a desktop Browser or an Android Browser started with Booster connected. You can watch from iOS.
+
 ## Related guides
 
 [Task steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-runtime.md) · [Android Booster](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/android-booster.md) · [Browser policy](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-policy.md) · [Browser configuration](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md)
 
-Reviewed: 2026-11-25. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

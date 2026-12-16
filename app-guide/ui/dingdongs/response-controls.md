@@ -15,6 +15,7 @@ Control the selected DingDong’s work in the current room or thread.
 | Mobile message avatar | Opens that DingDong's profile for this room. The Bell and numeric queue badge are separate controls. |
 | Request AI response | Idle Bell requests work for this DingDong in this room/thread. A Bell beside an older message does not limit context to that one message. Enabled state, Bell permission, room access, available AI features and compatible Gear can block a new request. |
 | Missing Gear | Use [Gear setup](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/equip-gear.md). Mobile's personal-room Bell can open setup instead of running; after saving and returning, press Bell again. Desktop can report missing configuration/Gear. |
+| Start browser broadcast / Stop browser broadcast | Single-DingDong header or shared chat participant row. Controls the [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-broadcast.md) for the current task. Stopping the broadcast leaves the task running. |
 | Interrupt DingDong | Pause icon shown for running work. Sends an interrupt request. Wait for the interrupted state before using Resume or Stop; a spinner is not proof of success. |
 | Resume | Play icon shown in interrupted state. Opens a desktop dialog or mobile bottom sheet. |
 | Tell DingDong how to continue | **Required nonblank** continuation instructions. Desktop's Resume button does nothing with blank text; mobile disables it. Enter adds a line in these multiline fields; use Resume to submit. |
@@ -58,4 +59,4 @@ AI feature availability can block new requests, Resume and countdown restart whi
 
 [Equip a DingDong with Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/equip-gear.md) · [Answer questions from a DingDong](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/answer-questions.md)
 
-Reviewed: 2026-10-24. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

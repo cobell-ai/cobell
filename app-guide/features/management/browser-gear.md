@@ -44,10 +44,12 @@ Creating a Browser persists it separately. Discarding the Gear draft does not de
 
 Also find this under: Sandbox Browser, approved browser, per-Gear policy.
 
+For a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-broadcast.md), check **Live screen stream** in the Browser and any separate Gear policy. Other approved Browsers used during the same task can appear too.
+
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/management/browser-gear.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/management/README.md)
 
 [Create and edit an isolated Browser](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md) · [Set Browser site access and permissions](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-policy.md)
 
-Reviewed: 2026-11-21. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

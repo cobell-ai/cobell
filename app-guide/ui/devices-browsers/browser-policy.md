@@ -22,7 +22,8 @@ Set the Browser-global limits, then narrow them further in individual Gear when 
 | Runtime host expansion | Permits supported additions to the runtime's host scope, subject to the remaining policy limits. |
 | Page/DOM mutation / Scripts | Permit the respective advanced page modifications. |
 | Security bypass / Content override | Permit the respective advanced security/content changes. |
-| PDF export / Live stream / Lifecycle control | Permit the respective advanced export, stream and browser lifecycle operations. |
+| PDF export / Lifecycle control | Allow PDF export or Browser lifecycle operations. |
+| Live screen stream | Allows a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/devices-browsers/browser-broadcast.md) of the tabs the DingDong uses. Android requires Booster. An iOS Browser cannot broadcast. |
 | Save | Persists global limits. In a Gear editor, save the Gear to persist its narrower policy. |
 
 ## Conditions and recovery
@@ -39,4 +40,4 @@ If a settings change is awaiting confirmation, runtime permissions can remain st
 
 [Task steps](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-policy.md) · [Create/edit a Browser](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-create.md) · [Approve Browsers in Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/management/browser-gear.md) · [Android Booster](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/android-booster.md)
 
-Reviewed: 2026-11-21. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.

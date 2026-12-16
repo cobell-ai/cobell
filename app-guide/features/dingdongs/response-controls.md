@@ -52,10 +52,12 @@ A quota termination can show a retry time. That label is neither a retry button 
 
 Also find this under: Bell button, ask AI, interrupt, pause, resume, stop, queued response.
 
+Use **Stop browser broadcast** to end a [live browser broadcast](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/devices-browsers/browser-broadcast.md) while the task continues. Interrupting the task or closing the viewer can leave sharing active.
+
 ## Related guides
 
 [Screen controls and locations](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/ui/dingdongs/response-controls.md) · [Feature index](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/README.md)
 
 [Equip a DingDong with Gear](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/equip-gear.md) · [Answer questions from a DingDong](https://raw.githubusercontent.com/cobell-ai/cobell/main/app-guide/features/dingdongs/answer-questions.md)
 
-Reviewed: 2026-11-23. UI labels use the English app language.
+Reviewed: 2026-12-17. UI labels use the English app language.
